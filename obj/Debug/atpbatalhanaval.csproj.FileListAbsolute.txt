@@ -1,0 +1,8 @@
+C:\Users\Cesar\Desktop\atpbatalhanaval\atpbatalhanaval\bin\Debug\atpbatalhanaval.exe.config
+C:\Users\Cesar\Desktop\atpbatalhanaval\atpbatalhanaval\bin\Debug\atpbatalhanaval.exe
+C:\Users\Cesar\Desktop\atpbatalhanaval\atpbatalhanaval\bin\Debug\atpbatalhanaval.pdb
+C:\Users\Cesar\Desktop\atpbatalhanaval\atpbatalhanaval\obj\Debug\atpbatalhanaval.csproj.AssemblyReference.cache
+C:\Users\Cesar\Desktop\atpbatalhanaval\atpbatalhanaval\obj\Debug\atpbatalhanaval.csproj.CoreCompileInputs.cache
+C:\Users\Cesar\Desktop\atpbatalhanaval\atpbatalhanaval\obj\Debug\atpbatalhanaval.exe
+C:\Users\Cesar\Desktop\atpbatalhanaval\atpbatalhanaval\obj\Debug\atpbatalhanaval.pdb
+C:\Users\Cesar\Desktop\atpbatalhanaval\atpbatalhanaval\obj\Debug\atpbatalhanaval.exe.config
